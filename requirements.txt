@@ -1,0 +1,7 @@
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+matplotlib>=3.8
+streamlit>=1.30
+pytest>=7.4
+tabulate>=0.9
