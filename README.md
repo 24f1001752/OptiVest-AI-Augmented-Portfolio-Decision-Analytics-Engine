@@ -89,7 +89,7 @@ a returns DataFrame of the same shape.
 | "Leverage AI-powered tools... contribute to AI-enabled solutions" | `insight_generator.py` + `prompts/recommendation_prompt.md` (documented prompt design, with a real LLM-call hook) |
 | "Foundational awareness of AI and generative AI concepts — prompt design basics" | `prompts/recommendation_prompt.md` explains the system/user prompt design choices explicitly |
 
-## Honest limitations (worth stating in an interview)
+## Honest limitations 
 
 - Return data is **synthetic**, calibrated to plausible sector-level
   return/volatility assumptions — not real NSE historical data (no live
