@@ -12,7 +12,7 @@ price history used here is SYNTHETIC, not real historical market data.
 Tickers and sector classifications are real (public knowledge, not
 copyrighted), but the return series are statistically simulated using
 sector-level return/volatility assumptions that are broadly in line with
-long-run Indian equity market behaviour.
+long-run Indian equity market behaviour."""
 
 
 
