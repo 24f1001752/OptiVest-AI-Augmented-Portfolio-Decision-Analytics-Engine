@@ -14,17 +14,7 @@ copyrighted), but the return series are statistically simulated using
 sector-level return/volatility assumptions that are broadly in line with
 long-run Indian equity market behaviour.
 
-SWAP-IN POINT FOR REAL DATA
-----------------------------
-To plug in real data later (e.g. via `yfinance`, NSE bhavcopy files, or an
-internal data warehouse table), replace `generate_price_history()` with a
-loader that returns a DataFrame of the same shape:
-    index   = trading dates
-    columns = tickers
-    values  = daily simple returns
-Every downstream module (optimizer, simulator, forecaster, decision_engine)
-only depends on that shape, not on how the data was produced.
-"""
+
 
 import numpy as np
 import pandas as pd
